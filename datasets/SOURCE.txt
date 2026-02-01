@@ -1,0 +1,3 @@
+The shapefile data is from the Federal Office of Topography swisstopo.
+
+It is free to use but you must refer to the source.
