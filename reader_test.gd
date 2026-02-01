@@ -51,7 +51,7 @@ func _add_polygons(polygons):
 func _ready() -> void:
 	var shpreader = ShapeFileReader.new()	
 	#shpreader.load("res://datasets/swissBOUNDARIES3D_1_5_TLM_KANTONSGEBIET.shp")
-	shpreader.load("res://datasets/swissTLMRegio_Lake.shp")
+	shpreader.load("res://datasets/swissTLMRegio_POI.shp")
 	print(shpreader.bbox)	
 	var polygons = []
 	for i in shpreader.get_record_count():

@@ -5,7 +5,7 @@ extends Node
 Read geometry data stored in .shp (Shape) files. Note: Not all types are
 implemented.
 
-Working types: 0 (Null), 3 (Polyline), 5 (Polygon), 15 (PolygonZ)
+Working types: 0 (Null), 1 (Point), 3 (Polyline), 5 (Polygon), 15 (PolygonZ)
 
 (c) 2026 by Pascal Schuppli
 
@@ -92,6 +92,8 @@ func _read_record(f : FileAccess):
 	var record
 	if record_type == 0:
 		record = ShapeFileNull.new()
+	elif record_type == 1:
+		record = ShapeFilePoint.new()
 	elif record_type == 3:
 		record = ShapeFilePolyline.new()
 	elif record_type == 5:
